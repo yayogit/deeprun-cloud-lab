@@ -5,8 +5,13 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "yahcov-cloud-lab-mcp"
 version = "0.1.0"
+description = "Minimal experimental MCP interoperability test server"
+readme = "README.md"
 requires-python = ">=3.10"
 dependencies = ["mcp>=1.9,<2"]
+
+[project.urls]
+Source = "https://github.com/yayogit/deeprun-cloud-lab"
 
 [project.scripts]
 yahcov-cloud-lab-mcp = "cloud_lab:main"
